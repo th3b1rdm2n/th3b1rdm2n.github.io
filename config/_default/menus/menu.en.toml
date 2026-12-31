@@ -4,15 +4,20 @@
   weight = -110
 
 [[main]]
+  name = "Dissections"
+  url = "dissections/"
+  weight = -109
+
+[[main]]
   name = "Archives"
   url = "post/archives/"
-  weight = -109
+  weight = -108
 
 # Submenus are done this way: parent -> identifier
 [[main]]
   name = "Links"
   identifier = "Links"
-  weight = -108
+  weight = -107
 [[main]]
   parent = "Links"
   name = "LinkedIn"
@@ -25,7 +30,7 @@
 [[main]]
   name = "About"
   url = "about/"
-  weight = -107
+  weight = -106
 
 # social menu links
 

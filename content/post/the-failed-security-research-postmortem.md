@@ -5,7 +5,7 @@ date: "2025-12-01"
 description: "An Invitation to Deep Thinking for Curious, Sharp, and Purposeful Minds."
 summary: "Deconstructing failed security research sessions to build better threat models."
 featured: true
-tags: ["Technology", "Security", "Presentation"]
+tags: ["Technology", "Security"]
 categories: ["Publication"]
 aliases: ["the-failed-security-research-postmortem"]
 thumbnail: "images/banner-the-failed-security-research-postmortem.webp"

@@ -76,8 +76,17 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.150.0'
+          hugo-version: '0.173.2'
           extended: true
+
+      # Hugo >= 0.170 ships no embedded SASS transpiler (libsass EOL Oct 2025).
+      # hugo-clarity compiles sass/main.sass, so CI needs the Dart Sass binary.
+      - name: Setup Dart Sass
+        run: |
+          SASS_VERSION=2.3.0
+          curl -sSL "https://github.com/sass/dart-sass/releases/download/${SASS_VERSION}/dart-sass-${SASS_VERSION}-linux-x64.tar.gz" \
+            | tar -xz -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
 
       - name: Setup Pages
         id: pages
