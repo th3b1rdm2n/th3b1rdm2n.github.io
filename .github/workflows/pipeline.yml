@@ -93,7 +93,7 @@ jobs:
         uses: actions/configure-pages@v3
 
       - name: Build with Hugo
-        run: hugo --gc --minify --baseURL "${{ steps.pages.output.base_url}}"
+        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url}}"
         env:
           HUGO_ENVIRONMENT: production
       
